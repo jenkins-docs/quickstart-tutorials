@@ -11,7 +11,7 @@ cloudbees-folder:6.1107.v31f8955765c8
 commons-lang3-api:3.21.0-122.v6a_ea_4fd34049
 commons-text-api:1.15.0-218.va_61573470393
 configuration-as-code:2153.v419360f1db_66
-coverage:4.3648.v5e77ec1a_a_664
+coverage:4.3656.v4dcd9f3b_9d61
 credentials-binding:728.v902a_273b_8947
 credentials:1521.v1e4763284417
 display-url-api:2.226.vff1391f4a_9c4
@@ -22,7 +22,7 @@ git-client:6.7.1
 git:5.11.0
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1988.v87ea_66346560
-github:1.47.0
+github:1.48.0
 gradle:2.22.1283.v53b_41fe4cb_d9
 instance-identity:203.v15e81a_1b_7a_38
 ionicons-api:94.vcc3065403257
@@ -33,9 +33,9 @@ javax-activation-api:1.2.0-8
 javax-mail-api:1.6.2-11
 jaxb:2.3.9-143.v5979df3304e6
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
-jquery3-api:3.7.1-687.v68d468e40b_30
+jquery3-api:3.8.0-763.vde263c2767db_
 junit:1458.1460.vd53b_087eeb_2c
-locale:641.v84f22d75fd8b_
+locale:655.v64b_c7da_95d92
 mailer:534.v1b_36f5864073
 matrix-auth:3.3
 matrix-project:954.v656d2cf610c4
@@ -78,6 +78,6 @@ workflow-durable-task-step:1479.v56e587f413a_7
 workflow-job:1624.ve973eb_34e031
 workflow-multibranch:842.v3a_b_59b_57b_e6e
 workflow-scm-step:487.v41313a_96b_65d
-workflow-step-api:724.v538c2362b_dfb_
+workflow-step-api:730.vdc9cb_b_1ea_43a_
 workflow-support:1035.v6a_23b_e298a_5d
 ws-cleanup:0.49
