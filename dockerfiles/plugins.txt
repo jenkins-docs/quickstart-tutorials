@@ -18,10 +18,10 @@ display-url-api:2.226.vff1391f4a_9c4
 durable-task:691.v5cfa_3c3da_a_03
 echarts-api:6.1.0-1321.v86c4c5114494
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
-git-client:6.7.1
-git:5.11.0
+git-client:6.7.2
+git:5.11.1
 github-api:1.330-492.v3941a_032db_2a_
-github-branch-source:1988.v87ea_66346560
+github-branch-source:1989.v8b_98b_d4859b_7
 github:1.48.0
 gradle:2.22.1283.v53b_41fe4cb_d9
 instance-identity:203.v15e81a_1b_7a_38
@@ -47,7 +47,7 @@ pipeline-build-step:609.v509153b_3e9ed
 pipeline-graph-analysis:254.v0f63a_a_447dca_
 pipeline-graph-view:1053.v9df19e6ceed2
 pipeline-groovy-lib:822.vc95f70dea_db_7
-pipeline-input-step:568.v0c9db_2652741
+pipeline-input-step:569.v0f8e151653c2
 pipeline-milestone-step:152.v6e22b_8cfc66c
 pipeline-model-api:2.2293.v6e7193cec599
 pipeline-model-definition:2.2293.v6e7193cec599
