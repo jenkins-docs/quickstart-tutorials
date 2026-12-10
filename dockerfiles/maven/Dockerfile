@@ -1,11 +1,11 @@
-FROM jenkins/ssh-agent:8.4.0-jdk21 as ssh-agent
+FROM jenkins/ssh-agent:9.10.0-jdk21 as ssh-agent
 
 # ca-certificates because curl uses certificates from ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl && apt-get clean && \
   rm -rf /var/lib/apt/lists/*
 
 # Now time to install maven
-ARG MAVEN_VERSION=3.9.16
+ARG MAVEN_VERSION=3.10.2
 
 # Set SHELL flags for RUN commands to allow -e and pipefail
 # Rationale:https://github.com/hadolint/hadolint/wiki/DL4006

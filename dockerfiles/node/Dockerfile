@@ -1,5 +1,5 @@
-FROM jenkins/ssh-agent:8.4.0-jdk21 as ssh-agent
-ARG NODE_MAJOR=24
+FROM jenkins/ssh-agent:9.10.0-jdk21 as ssh-agent
+ARG NODE_MAJOR=26
 
 # ca-certificates because curl uses certificates from ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl gnupg && \

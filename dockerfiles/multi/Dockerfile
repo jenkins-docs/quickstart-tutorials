@@ -1,4 +1,4 @@
-FROM jenkins/ssh-agent:8.4.0-jdk21 as ssh-agent
+FROM jenkins/ssh-agent:9.10.0-jdk21 as ssh-agent
 
 ARG NODE_MAJOR=20
 

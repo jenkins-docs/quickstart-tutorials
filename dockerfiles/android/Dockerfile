@@ -1,4 +1,4 @@
-FROM jenkins/ssh-agent:8.4.0-jdk21 as ssh-agent
+FROM jenkins/ssh-agent:9.10.0-jdk21 as ssh-agent
 
 # ca-certificates because curl uses certificates from ca-certificates
 RUN apt-get update && apt-get install -y --no-install-recommends adb build-essential ca-certificates curl file git python3 python3-pip unzip
@@ -30,9 +30,9 @@ ENV PATH /usr/local/bin:$PATH:$CMDLINE_TOOLS_HOME/bin:$ANDROID_HOME/:$ANDROID_HO
 ARG ANDROID_BUILD_TOOLS_VERSION=37.0.0
 
 RUN mkdir -p /usr/local/android-sdk-linux/cmdline-tools/latest && cd /usr/local/android-sdk-linux && \
-  curl -L -O  https://dl.google.com/android/repository/commandlinetools-linux-14742923_latest.zip && \
-  unzip -qq commandlinetools-linux-14742923_latest.zip -d tmp && mv tmp/cmdline-tools/* cmdline-tools/latest && \
-  rm -rf /usr/local/android-sdk-linux/commandlinetools-linux-14742923_latest.zip && \
+  curl -L -O  https://dl.google.com/android/repository/commandlinetools-linux-17093898_latest.zip && \
+  unzip -qq commandlinetools-linux-17093898_latest.zip -d tmp && mv tmp/cmdline-tools/* cmdline-tools/latest && \
+  rm -rf /usr/local/android-sdk-linux/commandlinetools-linux-17093898_latest.zip && \
   yes|/usr/local/android-sdk-linux/cmdline-tools/latest/bin/sdkmanager --licenses && \
   /usr/local/android-sdk-linux/cmdline-tools/latest/bin/sdkmanager --update && \
   /usr/local/android-sdk-linux/cmdline-tools/latest/bin/sdkmanager --list && \
