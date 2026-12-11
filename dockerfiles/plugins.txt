@@ -18,7 +18,7 @@ display-url-api:2.226.vff1391f4a_9c4
 durable-task:691.v5cfa_3c3da_a_03
 echarts-api:6.1.0-1321.v86c4c5114494
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
-git-client:6.7.2
+git-client:6.7.3
 git:5.11.1
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1989.v8b_98b_d4859b_7
