@@ -16,7 +16,7 @@ credentials-binding:728.v902a_273b_8947
 credentials:1525.va_cb_e1fa_4cc2a_
 display-url-api:2.226.vff1391f4a_9c4
 durable-task:693.v48cb_3a_dd448a_
-echarts-api:6.1.0-1321.v86c4c5114494
+echarts-api:6.1.0-1392.v4a_7d145e6d11
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 git-client:6.7.3
 git:5.11.1
