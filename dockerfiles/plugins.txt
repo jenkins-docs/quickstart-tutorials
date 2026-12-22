@@ -11,12 +11,12 @@ cloudbees-folder:6.1107.v31f8955765c8
 commons-lang3-api:3.21.0-122.v6a_ea_4fd34049
 commons-text-api:1.15.0-218.va_61573470393
 configuration-as-code:2160.v83dd55ee0c65
-coverage:4.3664.v9284a_2f2f93a_
+coverage:4.3685.vfda_95b_7de1e3
 credentials-binding:728.v902a_273b_8947
 credentials:1526.v40935b_b_7199d
 display-url-api:2.226.vff1391f4a_9c4
 durable-task:693.v48cb_3a_dd448a_
-echarts-api:6.1.0-1392.v4a_7d145e6d11
+echarts-api:6.1.0-1396.v0cc8ccf1dfee
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 git-client:6.7.3
 git:5.11.1
@@ -37,7 +37,7 @@ jquery3-api:3.8.0-763.vde263c2767db_
 junit:1458.1460.vd53b_087eeb_2c
 locale:655.v64b_c7da_95d92
 mailer:534.v1b_36f5864073
-matrix-auth:3.3
+matrix-auth:3.3.1
 matrix-project:954.v656d2cf610c4
 metrics:4.2.37-494.v06f9a_939d33a_
 mina-sshd-api-common:2.20.1-199.v8ce76b_c93542
