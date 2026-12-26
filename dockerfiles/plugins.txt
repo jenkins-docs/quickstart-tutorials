@@ -16,7 +16,7 @@ credentials-binding:728.v902a_273b_8947
 credentials:1527.v7e6fddefd489
 display-url-api:2.226.vff1391f4a_9c4
 durable-task:693.v48cb_3a_dd448a_
-echarts-api:6.1.0-1396.v0cc8ccf1dfee
+echarts-api:6.1.0-1400.va_e72464c2d40
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 git-client:6.7.3
 git:5.11.1
@@ -69,7 +69,7 @@ structs:362.va_b_695ef4fdf9
 timestamper:1042.v7996c05c9c96
 token-macro:477.vd4f0dc3cb_cf1
 trilead-api:2.284.v1974ea_324382
-variant:70.va_d9f17f859e0
+variant:88.ve669a_7ecb_e39
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
 workflow-basic-steps:1135.va_71e373564a_3
