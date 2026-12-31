@@ -21,7 +21,7 @@ font-awesome-api:7.2.0-965.ve3840b_696418
 git-client:6.7.3
 git:5.11.1
 github-api:1.330-492.v3941a_032db_2a_
-github-branch-source:1917.v9ee8a_39b_3d0d
+github-branch-source:1967.1970.vd86979736546
 github:1.48.0
 gradle:2.22.1283.v53b_41fe4cb_d9
 instance-identity:203.v15e81a_1b_7a_38
