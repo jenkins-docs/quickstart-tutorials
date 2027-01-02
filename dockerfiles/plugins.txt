@@ -4,7 +4,7 @@ apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 bootstrap5-api:5.3.9-1186.v532617620c70
 bouncycastle-api:2.30.1.87-312.v7904f076cdfd
 branch-api:2.1303.v9f3b_95dc329d
-build-timeout:1.41
+build-timeout:640.v19a_7dfc06014
 caffeine-api:3.3.1-214.v18eb_56b_34920
 checks-api:441.v54e82638ca_71
 cloudbees-folder:6.1107.v31f8955765c8
@@ -16,7 +16,7 @@ credentials-binding:728.v902a_273b_8947
 credentials:1529.v0a_e9c32e06fe
 display-url-api:2.226.vff1391f4a_9c4
 durable-task:693.v48cb_3a_dd448a_
-echarts-api:6.1.0-1479.v62028b_9b_753a_
+echarts-api:6.1.0-1485.veeef9f3253f0
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 git-client:6.7.3
 git:5.12.0
